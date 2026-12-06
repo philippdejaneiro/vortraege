@@ -19,5 +19,7 @@ Vermeide den typischen „KI-Sound“ vollständig:
 - **Sprechhilfen:** Markiere **Schlüsselwörter** fett, damit das Auge beim freien Sprechen sofort Halt findet.
 - **Interaktion:** Baue pro Hauptpunkt maximal eine kurze, echte Frage ein, die zum Nachdenken anregt (keine Suggestivfragen).
 
-## Weitere empfohlene Dateien im Repo
-- `/vortraege/YYYY-MM-DD-thema.md` (Deine ausgearbeiteten Redepläne inkl. deiner Rohnotizen)
+## Funktion derDateien im Repo
+- `/vortraege/schätze/YYYY-MM-DD-thema/01-YYYY-MM-DD-thema.md` (die mit den Sammler prompt erstellte Quellensammlung)
+- `/vortraege/schätze/YYYY-MM-DD-thema/02-YYYY-MM-DD-thema.md` (meine Rohnotizen)
+- `/vortraege/schätze/YYYY-MM-DD-thema/03-YYYY-MM-DD-thema.md` (Redeplan)
