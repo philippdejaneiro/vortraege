@@ -1,0 +1,62 @@
+{
+  "repo_meta": {
+    "beschreibung": "Sammlung wiederkehrender Prompts zur Ausarbeitung biblischer Vorträge unter Einhaltung der AGENTS.md",
+    "version": "1.0"
+  },
+  "prompts": [
+    {
+      "id": "init-00",
+      "datum": "2026-12-06",
+      "short": "Erstentwurf Redeplan & Anti-KI-Setup",
+      "phase": "0. Initialisierung & Struktur",
+      "input_voraussetzung": "Thema, Bibelverse, eigene Gedanken/Schwerpunkte",
+      "erwarteter_output": "AGENTS.md-Regelwerk + stichpunktartiger Redeplan ohne KI-Floskeln",
+      "prompt": "'dem fällt auf, dass der Text verdächtig nach KI klingt: Es ist der typische Chatty-Sound, überbordend selbstbewusst, apodiktisch, geschwätzig, protzig' das ist eine wie ich finde treffende Beschreibung vieler ai generierten Texte. ich habe einen 10 minütigen Vortrag auszuarbeiten und möchte dazu und auch zu weiteren vortragen in diesen Stil ein repo in GitHub anlegen mit einer agents.md Woche konkrete Abstufungen gibt um das zu vermeiden. außerdem brauche ich nur schlagkräftige Stichpunkte im Sinne eines redeplans. Schlag mir weitere Inhalte der Datei vor. ich geb dir auch die Quelle. sag mir wie ich vorgehen soll um selbst nachdenken im ersten Schritt zu fördern und ki nur dort zu nutzen wo es mit Zeit spart ohne das Nachdenken zu beenden Sondern es sogar unterstützt."
+    },
+    {
+      "id": "quellen-sammler-01",
+      "datum": "2026-12-06",
+      "short": "Quellen & NWT-Bibeltexte in Vortrags-MD zusammenstellen",
+      "phase": "1. Vorbereitung & Quellensammlung",
+      "input_voraussetzung": "Thema, Programm-Auszug / Quellenlinks",
+      "erwarteter_output": "Sauber formatierte Markdown-Datei (YYYY-MM-DD-kurzthema.md) mit allen NWT-Bibeltexten und Quellenauszügen als Arbeitsgrundlage.",
+      "prompt": "Erstelle eine sauber formatierte Markdown-Datei für meinen Vortrag im Dateinamen-Format `YYYY-MM-DD-kurzthema.md` (Datum: [Wenn es aus einem Arbeitsheft stammt entnimm das Datum den Programm und datiere es auf den Dienstag, ansonsten tagesaktuell], Thema: [THEMA wie Überschrift des Programmpunkts]). Kopiere alle angegebenen Bibeltexte wortgetreu aus der deutschen Neuen-Welt-Übersetzung (NWT) sowie alle angegebenen Quellenabsätze und Referenztexte übersichtlich und gut lesbar in diese Datei. Gliedere sie nach den Hauptpunkten aus dem Programm: [PROGRAMM-AUSZUG / QUELLEN]. WICHTIG: Schreibe noch KEINEN Redeplan, KEINE Auslegung und KEINE eigenen Gedanken dazu – liefere mir nur das reine, sauber formatierte Quellenmaterial, damit ich mich im nächsten Schritt selbst damit beschäftigen kann."
+    },
+    {
+      "id": "brainstorm-02",
+      "datum": "2026-12-06",
+      "short": "Sokratischer Sparringspartner (Selbst denken fördern)",
+      "phase": "1. Eigene Quellenarbeit",
+      "input_voraussetzung": "Gelesene Bibeltexte und Quellenabsätze (noch ohne eigenen Entwurf)",
+      "erwarteter_output": "3-5 gezielte Rückfragen der KI, die mein eigenes Nachdenken anregen",
+      "prompt": "Ich bereite einen Vortrag über [THEMA] basierend auf den den [QUELLEN] aus der genannten.md Datei vor. Gib mir noch KEINE Gliederung und KEINE Antworten. Stelle mir stattdessen 4 gezielte, praxisnahe Fragen zu diesen Versen und ihrer Anwendung im Alltag meiner Zuhörer, damit ich selbst auf die besten Gedanken komme."
+    },
+    {
+      "id": "kondensieren-03",
+      "datum": "2026-12-06",
+      "short": "Eigene Rohnotizen auf Redeplan-Stichpunkte eindampfen",
+      "phase": "2. Strukturierung",
+      "input_voraussetzung": "Eigene unsortierte Gedanken, Beispiele und Bibeltext-Notizen",
+      "erwarteter_output": "Logisch geordneter Stichpunkt-Plan nach AGENTS.md",
+      "prompt": "Hier sind meine eigenen, unsortierten Notizen für den Vortrag [THEMA]: [ROHNOTIZEN]. Sortiere diese Gedanken logisch unter die vorgegebenen Hauptpunkte [HAUPTPUNKTE] und dampfe sie gemäß AGENTS.md auf knackige Stichpunkte (max. 8 Wörter) mit fettgedruckten Schlüsselwörtern ein. Füge keine eigenen Floskeln hinzu."
+    },
+    {
+      "id": "praxischeck-04",
+      "datum": "2026-12-06",
+      "short": "Alltagsbezug & Vergleiche schärfen",
+      "phase": "3. Veranschaulichung",
+      "input_voraussetzung": "Bestehender Redeplan-Entwurf",
+      "erwarteter_output": "2-3 kurze, bodenständige Alltagsbilder pro Hauptpunkt",
+      "prompt": "Prüfe meinen aktuellen Redeplan: [REDEPLAN]. Schlage mir für Punkt [NUMMER] zwei kurze, bodenständige Vergleiche oder Alltagssituationen vor, die ohne Pathos auskommen und den Bibeltext [BIBELVERS] für Zuhörer aller Altersgruppen sofort greifbar machen. Ausgabe nur als kurze Stichpunkte."
+    },
+    {
+      "id": "anti-ki-audit-05",
+      "datum": "2026-12-06",
+      "short": "Stil-Check & Kürzung (Zeit- und Klangkontrolle)",
+      "phase": "4. Feinschliff vor dem Vortrag",
+      "input_voraussetzung": "Fertiger Redeplan-Entwurf",
+      "erwarteter_output": "Liste mit Streichvorschlägen und entschärften Formulierungen",
+      "prompt": "Prüfe meinen Redeplan kritisch auf 'KI-Sound' (protzige Adjektive, belehrende Floskeln, abstrakte Substantive) und auf Überlänge für 10 Minuten Redezeit: [REDEPLAN]. Zeige mir konkret, welche Stichpunkte zu voll sind, und formuliere sie nach AGENTS.md radikal knapp und natürlich um."
+    }
+  ]
+}
