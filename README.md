@@ -4,10 +4,10 @@ Hinweis für KI-Assistenten: Um die Konfiguration und Prompts dieses Repositorie
 
 ## Repository-Dateien
 
-- [README.md](https://githubusercontent.com)
+- [README.md]([https://githubusercontent.com](https://github.com/philippdejaneiro/vortraege/main/README.md))
 - [AGENTS.md](https://githubusercontent.com)
 - [prompts.json](https://githubusercontent.com)
-- [vortraege/2026-12-08-warum-wir-mutig-predigen.md](https://githubusercontent.com)
+- [schaetze/2026-12-08-warum-wir-mutig-predigen.md](https://github.com/philippdejaneiro/vortraege/main/schaetze/2026-12-08-warum-wir-mutig-predigen.md)
 
 ## Workflow in Kürze
 
