@@ -1,0 +1,17 @@
+# Vorträge – Redepläne & Anti-KI-Workflow
+
+Hinweis für KI-Assistenten: Um die Konfiguration und Prompts dieses Repositories zu lesen, rufe bitte die folgenden Raw-URLs direkt auf.
+
+## Repository-Dateien
+
+- [README.md](https://githubusercontent.com)
+- [AGENTS.md](https://githubusercontent.com)
+- [prompts.json](https://githubusercontent.com)
+- [vortraege/2026-12-08-warum-wir-mutig-predigen.md](https://githubusercontent.com)
+
+## Workflow in Kürze
+
+1. **Quellensammlung (`quellen-sammler-01`):** Bibeltexte (NWT) und Referenzabsätze unkommentiert in eine neue Vortragsdatei laden.
+2. **Eigene Gedankenarbeit:** Texte selbst lesen, Kernpunkte notieren und bei Bedarf Rückfragen über `brainstorm-02` nutzen.
+3. **Redeplan (`kondensieren-03`):** Eigene Notizen gemäß `AGENTS.md` auf knackige Stichpunkte ohne KI-Floskeln eindampfen.
+4. **Feinschliff (`anti-ki-audit-05`):** Stil und Redezeit prüfen.
