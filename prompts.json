@@ -34,11 +34,11 @@
     {
       "id": "kondensieren-03",
       "datum": "2026-12-06",
-      "short": "Eigene Rohnotizen auf Redeplan-Stichpunkte eindampfen",
+      "short": "Eigene Rohnotizen auf Redeplan eindampfen",
       "phase": "2. Strukturierung",
       "input_voraussetzung": "Eigene unsortierte Gedanken, Beispiele und Bibeltext-Notizen",
       "erwarteter_output": "Logisch geordneter Stichpunkt-Plan nach AGENTS.md",
-      "prompt": "Hier sind meine eigenen, unsortierten Notizen für den Vortrag [THEMA]: [ROHNOTIZEN]. Sortiere diese Gedanken logisch unter die vorgegebenen Hauptpunkte [HAUPTPUNKTE] und dampfe sie gemäß AGENTS.md auf knackige Stichpunkte (max. 8 Wörter) mit fettgedruckten Schlüsselwörtern ein. Füge keine eigenen Floskeln hinzu."
+      "prompt": "Hier sind meine eigenen, unsortierten Notizen für den Vortrag [THEMA]: [ROHNOTIZEN]. Sortiere diese Gedanken logisch unter die vorgegebenen Hauptpunkte [HAUPTPUNKTE] und dampfe sie gemäß AGENTS.md mit fettgedruckten Schlüsselwörtern ein. Füge keine Floskeln hinzu."
     },
     {
       "id": "praxischeck-04",
