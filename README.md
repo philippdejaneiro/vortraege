@@ -14,5 +14,6 @@ Hinweis für KI-Assistenten: Um die Konfiguration und Prompts dieses Repositorie
 
 1. **Quellensammlung (`quellen-sammler-01`):** Bibeltexte (NWT) und Referenzabsätze unkommentiert in eine neue Vortragsdatei laden.
 2. **Eigene Gedankenarbeit:** Texte selbst lesen, Kernpunkte notieren und bei Bedarf Rückfragen über `brainstorm-02` nutzen.
-3. **Redeplan (`kondensieren-03`):** Eigene Notizen gemäß `AGENTS.md` auf knackige Stichpunkte ohne KI-Floskeln eindampfen.
-4. **Feinschliff (`anti-ki-audit-05`):** Stil und Redezeit prüfen.
+3. **Erklären Veranschaulichen Anwenden (`praxischeck-03`):** 
+5. **Redeplan (`kondensieren-04`):** Eigene Notizen gemäß `AGENTS.md` auf kurze Gedanken ohne KI-Floskeln eindampfen.
+6. **Feinschliff (`anti-ki-audit-05`):** Stil und Redezeit prüfen.
