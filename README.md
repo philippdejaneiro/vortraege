@@ -9,6 +9,7 @@ Hinweis für KI-Assistenten: Um die Konfiguration und Prompts dieses Repositorie
 - [prompts.json](https://github.com/philippdejaneiro/vortraege/blob/d994082f9eeebc434d32ff0874dbe29cdb43bb04/prompts.json)
 - [schätze/2026-12-08-warum-wir-mutig-predigen/01-2026-12-08-warum-wir-mutig-predigen.md](https://github.com/philippdejaneiro/vortraege/blob/d994082f9eeebc434d32ff0874dbe29cdb43bb04/sch%C3%A4tze/2026-12-08-warum-wir-mutig-predigen/01-2026-12-08-warum-wir-mutig-predigen.md)
 - [schätze/2026-12-08-warum-wir-mutig-predigen/02-2026-12-08-warum-wir-mutig-predigen.md](https://github.com/philippdejaneiro/vortraege/blob/d994082f9eeebc434d32ff0874dbe29cdb43bb04/sch%C3%A4tze/2026-12-08-warum-wir-mutig-predigen/02-2026-12-08-warum-wir-mutig-predigen.md)
+- [schätze/2026-12-08-warum-wir-mutig-predigen/03-2026-12-08-warum-wir-mutig-predigen.md](https://github.com/philippdejaneiro/vortraege/blob/1c60b29b8fa3b83876688e8f92dce003964d5c4c/sch%C3%A4tze/2026-12-08-warum-wir-mutig-predigen/03-2026-12-08-warum-wir-mutig-predigen)
 
 ## Workflow in Kürze
 
