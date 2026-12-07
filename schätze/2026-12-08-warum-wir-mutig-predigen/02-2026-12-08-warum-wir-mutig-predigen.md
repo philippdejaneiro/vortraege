@@ -10,6 +10,7 @@
 Was brauchen wir, um unseren Auftrag zu erfüllen?
 Durch Gottes Geist die nötige Kraft.
 nur durch die Kraft des Geistes Gottes in der Lage zu predigen. 
+Jehova macht Hesekiel nicht gefühllos, sondern widerstandsfähig. Ebenso soll das Stirn hart machen nicht heißen, das wir ohne Mitgefühl Gegenüber niederpredigen oder seine Gefühle ignorieren. vielleicht ist er verständlicherweise verärgert, da ist sicher Demut angebracht und unser Verständnis kann ihn vielleicht besänftigen.
 Teufel Krieg gegen uns führt, menschlichen Standpunkt aus sind wir ihm hoffnungslos unterlegen. 
 durch unsere Predigttätigkeit besiegen wir ihn Off12:11 Sie haben ihn besiegt durch das Blut des Lammes und durch die Botschaft, die sie bekannt machten, und sie haben ihre Seele selbst angesichts des Todes nicht geliebt.
 zeigen wir, dass wir uns von ihm nicht einschüchtern lassen. 
