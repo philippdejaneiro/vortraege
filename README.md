@@ -5,10 +5,10 @@ Hinweis für KI-Assistenten: Um die Konfiguration und Prompts dieses Repositorie
 ## Repository-Dateien
 
 - [README.md](https://github.com/philippdejaneiro/vortraege/blob/81a72fc510bf482f1ddf0f5104ee0f30f6cd1189/README.md)
-- [AGENTS.md](https://github.com/philippdejaneiro/vortraege/blob/81a72fc510bf482f1ddf0f5104ee0f30f6cd1189/AGENTS.md))
+- [AGENTS.md](https://github.com/philippdejaneiro/vortraege/blob/81a72fc510bf482f1ddf0f5104ee0f30f6cd1189/AGENTS.md)
 - [prompts.json](https://github.com/philippdejaneiro/vortraege/blob/81a72fc510bf482f1ddf0f5104ee0f30f6cd1189/prompts.json)
-- [schätze/2026-12-08-warum-wir-mutig-predigen/01-2026-12-08-warum-wir-mutig-predigen.md](https://github.com/philippdejaneiro/vortraege/blob/0356864f840fd3ccc145f8de2e4918d9f71e9a07/sch%C3%A4tze/2026-12-08-warum-wir-mutig-predigen/01-2026-12-08-warum-wir-mutig-predigen.md))
-- [schätze/2026-12-08-warum-wir-mutig-predigen/02-2026-12-08-warum-wir-mutig-predigen.md](https://github.com/philippdejaneiro/vortraege/blob/0356864f840fd3ccc145f8de2e4918d9f71e9a07/sch%C3%A4tze/2026-12-08-warum-wir-mutig-predigen/02-2026-12-08-warum-wir-mutig-predigen.md))
+- [schätze/2026-12-08-warum-wir-mutig-predigen/01-2026-12-08-warum-wir-mutig-predigen.md](https://github.com/philippdejaneiro/vortraege/blob/0356864f840fd3ccc145f8de2e4918d9f71e9a07/sch%C3%A4tze/2026-12-08-warum-wir-mutig-predigen/01-2026-12-08-warum-wir-mutig-predigen.md)
+- [schätze/2026-12-08-warum-wir-mutig-predigen/02-2026-12-08-warum-wir-mutig-predigen.md](https://github.com/philippdejaneiro/vortraege/blob/0356864f840fd3ccc145f8de2e4918d9f71e9a07/sch%C3%A4tze/2026-12-08-warum-wir-mutig-predigen/02-2026-12-08-warum-wir-mutig-predigen.md)
 
 ## Workflow in Kürze
 
