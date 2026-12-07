@@ -1,5 +1,6 @@
 # 1. Warum wir mutig predigen
 
+Anfangsgedanke: situation aus Dienst wo jemand bösartig reagiert, auf Unsicherheit und Ängste vieler Verkündiger eingehen
 ## Hauptpunkt 1: Jehova gibt uns Kraft und steht uns zur Seite
 
 ### Bibeltexte (NWT)
@@ -43,9 +44,12 @@ Wenn wir viel mit der Bibel arbeiten, sieht jeder gleich, dass wir nicht eigene 
 
 * **1. Timotheus 4:16:** „16 Achte immer auf ...dein Lehren...wirst du sowohl dich retten als auch die, die auf dich hören.“
 
+Weg von Einwände durch schlagkräftige Argumente widerlegen, hin zu sicherstellen, dass die eigenen Worte freundlich und respektvoll klingen, damit unser Verhalten die gute Botschaft nicht blockiert.
+
 ### Referenzabsätze
 * ***w18.05* 19 Abs. 8–9 („Warum wir ‚fortwährend viel Frucht tragen‘“):**
   * **Abs. 8:** Noah als ‚Prediger‘ bezeichnet. Warnung vor der bevorstehenden Flut. Trotz der Gleichgültigkeit der Menschen hörte Noah nicht auf, sie zu warnen.“
+denke bei Ablehnung an Noah: Unser Erfolg hängt nicht an der Reaktion, sondern daran, dass wir treu weiter hingehen und niemandem die Chance nehmen, doch noch zuzuhören.
   * **Abs. 9:** erklären, was Jehova für die Zukunft vorgesehen hat.
 warnen dass Gottes Königreich dieser gottlosen Welt ein Ende machen wird
 ### Referenzabsätze
