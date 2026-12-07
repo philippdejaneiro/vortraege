@@ -25,7 +25,7 @@
       "id": "brainstorm-02",
       "datum": "2026-12-06",
       "short": "Sokratischer Sparringspartner (Selbst denken fördern)",
-      "phase": "1. Eigene Quellenarbeit",
+      "phase": "1. Vorbereitung & Quellensammlung",
       "input_voraussetzung": "Gelesene Bibeltexte und Quellenabsätze (noch ohne eigenen Entwurf)",
       "erwarteter_output": "3-5 gezielte Rückfragen der KI, die mein eigenes Nachdenken anregen",
       "prompt": "Ich bereite einen Vortrag über [THEMA] basierend auf den den [QUELLEN] aus der genannten.md Datei vor. Gib mir noch KEINE Gliederung und KEINE Antworten. Stelle mir stattdessen 4 gezielte, praxisnahe Fragen zu diesen Versen und ihrer Anwendung im Alltag meiner Zuhörer, damit ich selbst auf die besten Gedanken komme."
