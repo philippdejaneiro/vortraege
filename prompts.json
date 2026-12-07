@@ -47,7 +47,7 @@
       "phase": "3. Veranschaulichung",
       "input_voraussetzung": "Bestehender Redeplan-Entwurf",
       "erwarteter_output": "2-3 kurze, bodenständige Alltagsbilder pro Hauptpunkt",
-      "prompt": "Prüfe meinen aktuellen Redeplan: [REDEPLAN]. Schlage mir für Punkt [NUMMER] zwei kurze, bodenständige Vergleiche oder Alltagssituationen vor, die ohne Pathos auskommen und den Bibeltext [BIBELVERS] für Zuhörer aller Altersgruppen sofort greifbar machen. Ausgabe nur als kurze Stichpunkte."
+      "prompt": "Prüfe meinen aktuellen Redeplan: [REDEPLAN]. Schlage mir für Punkt [NUMMER] zwei kurze, bodenständige Vergleiche oder Alltagssituationen vor, die ohne Pathos auskommen und den Bibeltext [BIBELVERS] für Zuhörer verschiedener Altersgruppen, Singles, ältere, Familien mit kleinen Kindern, erklären, veranschaulichen und anwenden. Ausgabe nur als kurze Stichpunkte."
     },
     {
       "id": "anti-ki-audit-05",
