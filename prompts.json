@@ -1,7 +1,6 @@
 {
   "repo_meta": {
-    "beschreibung": "Sammlung wiederkehrender Prompts zur Ausarbeitung biblischer Vorträge unter Einhaltung der AGENTS.md",
-    "version": "1.0"
+    "beschreibung": "Sammlung wiederkehrender Prompts zur Ausarbeitung biblischer Vorträge unter Einhaltung der AGENTS.md"
   },
   "prompts": [
     {
@@ -36,8 +35,8 @@
       "datum": "2026-12-06",
       "short": "Eigene Rohnotizen auf Redeplan eindampfen",
       "phase": "3. Strukturierung",
-      "input_voraussetzung": "Eigene unsortierte Gedanken, Beispiele und Bibeltext-Notizen",
-      "erwarteter_output": "Logisch geordneter Stichpunkt-Plan nach AGENTS.md",
+      "input_voraussetzung": "Eigene unsortierte Gedanken, Beispiele und Bibeltext-Notizen, ausgewählte Erklärungen, Veranschaulichungen und Anwendungen von Bibeltexten",
+      "erwarteter_output": "Logisch geordneter Redeplan nach AGENTS.md",
       "prompt": "Hier sind meine eigenen, unsortierten Notizen für den Vortrag [THEMA]: [ROHNOTIZEN]. Sortiere diese Gedanken logisch unter die vorgegebenen Hauptpunkte [HAUPTPUNKTE] und dampfe sie gemäß AGENTS.md mit fettgedruckten Schlüsselwörtern ein. Füge keine Floskeln hinzu."
     },
     {
