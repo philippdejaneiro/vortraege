@@ -1,6 +1,7 @@
 # 1. Warum wir mutig predigen
 
-Anfangsgedanke: situation aus Dienst wo jemand bösartig reagiert, auf Unsicherheit und Ängste vieler Verkündiger eingehen
+Anfangsgedanke: konkrete situation in Erstgespräch an Tür wo jemand bösartig reagiert, auf Unsicherheit und Ängste vieler Verkündiger eingehen
+Brücke zum Bibeltext: Genau so eine schroffe Ablehnung erwartete auch Hesekiel – und Jehova gab ihm drei Gründe, trotzdem ruhig und mutig weiterzumachen.
 ## Hauptpunkt 1: Jehova gibt uns Kraft und steht uns zur Seite
 
 ### Bibeltexte (NWT)
@@ -11,7 +12,7 @@ Anfangsgedanke: situation aus Dienst wo jemand bösartig reagiert, auf Unsicherh
 Was brauchen wir, um unseren Auftrag zu erfüllen?
 Durch Gottes Geist die nötige Kraft.
 nur durch die Kraft des Geistes Gottes in der Lage zu predigen. 
-Jehova macht Hesekiel nicht gefühllos, sondern widerstandsfähig. Ebenso soll das Stirn hart machen nicht heißen, das wir ohne Mitgefühl Gegenüber niederpredigen oder seine Gefühle ignorieren. vielleicht ist er verständlicherweise verärgert, da ist sicher Demut angebracht und unser Verständnis kann ihn vielleicht besänftigen.
+Jehova macht Hesekiel nicht gefühllos, sondern widerstandsfähig. Ebenso soll das Stirn hart machen nicht heißen, das wir ohne Mitgefühl Gegenüber niederpredigen oder seine Gefühle ignorieren.bedeutet nicht, dass wir uns ein dickes Fell zulegen und Leute kalt abfertigen.   vielleicht ist er verständlicherweise verärgert, da ist sicher Demut angebracht statt uns persönlich angegriffen zu fühlen. und unser Verständnis kann ihn vielleicht besänftigen.
 Teufel Krieg gegen uns führt, menschlichen Standpunkt aus sind wir ihm hoffnungslos unterlegen. 
 durch unsere Predigttätigkeit besiegen wir ihn Off12:11 Sie haben ihn besiegt durch das Blut des Lammes und durch die Botschaft, die sie bekannt machten, und sie haben ihre Seele selbst angesichts des Todes nicht geliebt.
 zeigen wir, dass wir uns von ihm nicht einschüchtern lassen. 
