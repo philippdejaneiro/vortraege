@@ -44,9 +44,9 @@
       "datum": "2026-12-06",
       "short": "Eigene Rohnotizen auf Redeplan eindampfen",
       "phase": "3. Strukturierung",
-      "input_voraussetzung": "Eigene unsortierte Gedanken, Beispiele und Bibeltext-Notizen, ausgewählte Erklärungen, Veranschaulichungen und Anwendungen von Bibeltexten",
+      "input_voraussetzung": "[ROHNOTIZEN]: Eigene unsortierte Gedanken, Beispiele und Bibeltext-Notizen, ausgewählte Erklärungen, Veranschaulichungen und Anwendungen von Bibeltexten",
       "erwarteter_output": "Logisch geordneter Redeplan nach AGENTS.md",
-      "prompt": "Hier sind meine eigenen, unsortierten Notizen für den Vortrag [THEMA]: [ROHNOTIZEN]. Sortiere diese Gedanken logisch unter die vorgegebenen Hauptpunkte [HAUPTPUNKTE] und dampfe sie gemäß AGENTS.md mit fettgedruckten Schlüsselwörtern ein. Füge keine Floskeln hinzu."
+      "prompt": "Hier sind meine eigenen, unsortierten Notizen für den Vortrag [THEMA]: [ROHNOTIZEN]. Sortiere diese Gedanken logisch unter die vorgegebenen Hauptpunkte [HAUPTPUNKTE] und dampfe sie gemäß AGENTS.md mit fettgedruckten Schlüsselwörtern ein. Füge keine Floskeln hinzu. Achte darauf, wir sich die Rohnotizen von der Quellensammlung unterscheiden. Hieraus geht mein Fokus auf Themen hervor. Verwende von mir hinzugefügte ausgewählte Erklärungen, Veranschaulichungen und Anwendungen von Bibeltexten."
     },
     {
       "id": "anti-ki-audit-05",
