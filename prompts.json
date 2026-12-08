@@ -58,5 +58,36 @@
       "erwarteter_output": "Liste mit Streichvorschlägen und entschärften Formulierungen",
       "prompt": "Prüfe meinen Redeplan kritisch auf 'KI-Sound' (protzige Adjektive, belehrende Floskeln, abstrakte Substantive) und auf Überlänge für 10 Minuten Redezeit: [REDEPLAN]. Zeige mir konkret, welche Stichpunkte zu voll sind, und formuliere sie nach AGENTS.md radikal knapp und natürlich um."
     }
+    {
+  "prompt_optimization_profile": {
+    "meta_goal": "Erstellung eines maximal sprechbaren, authentischen 10-Minuten-Redeplans durch intelligente Synthese aus Quellensammlung und persönlichen Rohnotizen.",
+    "key_transformations_observed": {
+      "1_emotional_nuance_and_authenticity": {
+        "rule": "Erweitere dramatische Standardszenarien (z.B. 'angeschrien werden') um subtile, realistische Alltagsmomente (z.B. 'verächtlicher oder bemitleidender Blick einer eigentlich sympathischen Person').",
+        "psychological_depth": "Benenne konkrete innere Gefühle statt allgemeiner Begriffe (z.B. 'Gefühl von Ablehnung, Versagen und Wertlosigkeit' statt nur 'Unsicherheit')."
+      },
+      "2_rhetorical_structure_and_pacing": {
+        "hook_before_scripture": "Setze den emotionalen oder praktischen Nutzen (das 'Warum') VOR das Bibelzitat, um Spannung aufzubauen (Beispiel HP2: Erst 'Das nimmt enormen Druck...', dann der Vers).",
+        "trim_scripture_quotes": "Kürze Haupt-Bibeltexte auf den unmittelbaren Kernvers, wenn der vorhergehende Vers bereits im Gedankengang paraphrasiert wurde (Beispiel HP2: Nur Vers 11 zitieren, Vers 10 in die Erklärung einbauen).",
+        "bridge_between_points": "Nutze verbindende Gedanken zwischen den Hauptpunkten (Beispiel HP3: Verknüpfe Hesekiel 3:19 nahtlos mit 1. Timotheus 4:16 über den gemeinsamen Gedanken 'eigenes Leben retten')."
+      },
+      "3_language_and_delivery_style": {
+        "conversational_imperfection": "Bevorzuge echte gesprochene Sprache gegenüber geschliffener Schriftsprache. Nutze direkte, griffige Formulierungen aus den Rohnotizen (z.B. 'alte Schule' statt abstrakter Umschreibungen).",
+        "reduce_citation_clutter": "Entferne überflüssige Bibelstellen-Klammern im Fließtext (z.B. (Mat. 5:10; 1. Pet. 4:14)), wenn der Gedanke für sich steht und beim freien Sprechen nur den Lesefluss stört.",
+        "visual_cues": "Setze eigene Marker wie '- Bild' an Stellen, an denen im Vortrag ein visuelles Medium gezeigt wird."
+      },
+      "4_content_prioritization": {
+        "integration_of_sources": "Verwebe sekundäre Quellen (wie bt Kap. 17 'logische Argumentation') direkt in praktische Handlungsschritte (z.B. in die 3 Schritte des Bibellesens), statt sie als separate Theoriepunkte abzuarbeiten.",
+        "tangible_metaphors": "Ziehe das zentrale Bild des Vortrags (hier: 'harte Stirn', an der Verletzungen 'abprallen') bis in den allerletzten Satz des Schlusses durch (Klammer-Effekt)."
+      }
+    },
+    "updated_prompt_instructions": [
+      "Mische in der Einleitung laute Ablehnung mit stiller, subtiler Ablehnung (z.B. bemitleidende Blicke).",
+      "Stelle bei Haupt-Bibeltexten den praktischen Nutzen für den Zuhörer oft direkt vor das Zitat und kürze das Zitat auf die Verse, die nicht schon im Fließtext erklärt wurden.",
+      "Verzichte auf Bibelstellen-Klammern am Satzende, wenn der Vers nicht aktiv vorgelesen oder zitiert wird.",
+      "Übernehme umgangssprachliche, bildhafte Begriffe aus den Rohnotizen (wie 'alte Schule') wörtlich, statt sie akademisch zu glätten.",
+      "Verknüpfe den Schlussgedanken direkt mit der zentralen Metapher aus Hauptpunkt 1, um einen runden Bogen zu schlagen."
+    ]
+  }
   ]
 }
