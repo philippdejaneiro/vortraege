@@ -1,0 +1,187 @@
+{
+  "meta": {
+    "quelle": "Der Wachtturm – Studienausgabe | Oktober 2026, S. 6–11",
+    "studienzeitraum": "7.–13. Dezember 2026",
+    "lied_anfang": {
+      "nummer": 46,
+      "titel": "Hab Dank, Herr Jehova!"
+    },
+    "lied_ende": {
+      "nummer": 139,
+      "titel": "Siehst du dich in der neuen Welt?"
+    },
+    "titel": "„Zeigt, dass ihr dankbar seid“ – warum und wie?",
+    "leittext": {
+      "text": "„Zeigt, dass ihr dankbar seid“",
+      "bibelstelle": "Kolosser 3:15"
+    },
+    "fokus": "Wie man Dankbarkeit entwickeln und zeigen kann.",
+    "doc_id": "2026601",
+    "hinweis_datenquelle": "Die hochgeladene .jwlibrary-Backupdatei wurde als roher Textstrom übergeben, wodurch die binäre SQLite-Datenbank (userData.db) nicht ausgelesen werden konnte. Die Felder für Kommentare und Unterstreichungen wurden daher als leere Vorlagen angelegt."
+  },
+  "struktur": [
+    {
+      "abschnitt_id": "einleitung",
+      "ueberschrift": null,
+      "eintraege": [
+        {
+          "absatz": "1",
+          "frage": "Was zeigt Johns Beispiel? (Siehe auch die Bilder.)",
+          "deine_bemerkung": "",
+          "unterstrichene_gedanken": [],
+          "besonders_bemerkenswert": false
+        },
+        {
+          "absatz": "2",
+          "frage": "Was trifft heute auf viele zu?",
+          "deine_bemerkung": "",
+          "unterstrichene_gedanken": [],
+          "besonders_bemerkenswert": false
+        },
+        {
+          "absatz": "3",
+          "frage": "Worum geht es in diesem Artikel?",
+          "deine_bemerkung": "",
+          "unterstrichene_gedanken": [],
+          "besonders_bemerkenswert": false
+        }
+      ]
+    },
+    {
+      "abschnitt_id": "hauptteil_1",
+      "ueberschrift": "WARUM WIR DANKBAR SEIN SOLLTEN",
+      "eintraege": [
+        {
+          "absatz": "4",
+          "frage": "Warum schaden wir uns mit Undankbarkeit?",
+          "deine_bemerkung": "",
+          "unterstrichene_gedanken": [],
+          "besonders_bemerkenswert": false
+        },
+        {
+          "absatz": "5",
+          "frage": "Wie wirkt sich Dankbarkeit aus?",
+          "deine_bemerkung": "",
+          "unterstrichene_gedanken": [],
+          "besonders_bemerkenswert": false
+        },
+        {
+          "absatz": "6",
+          "frage": "Warum helfen Dankgebete gegen Sorgen? (Philipper 4:6, 7).",
+          "deine_bemerkung": "",
+          "unterstrichene_gedanken": [],
+          "besonders_bemerkenswert": false
+        },
+        {
+          "absatz": "7",
+          "frage": "Warum bringt uns Dankbarkeit Jehova näher? (Jakobus 1:17).",
+          "deine_bemerkung": "",
+          "unterstrichene_gedanken": [],
+          "besonders_bemerkenswert": false
+        }
+      ]
+    },
+    {
+      "abschnitt_id": "hauptteil_2",
+      "ueberschrift": "WIE WIR TIEFE DANKBARKEIT ENTWICKELN KÖNNEN",
+      "eintraege": [
+        {
+          "absatz": "8",
+          "frage": "Was bringt es uns, darüber nachzudenken, wie Jehova früher für uns da war? (2. Korinther 4:7).",
+          "deine_bemerkung": "",
+          "unterstrichene_gedanken": [],
+          "besonders_bemerkenswert": false
+        },
+        {
+          "absatz": "9-10",
+          "frage": "Welche Geschenke Jehovas nimmst du jeden Tag wahr? (Siehe auch das Bild.)",
+          "deine_bemerkung": "",
+          "unterstrichene_gedanken": [],
+          "besonders_bemerkenswert": false
+        },
+        {
+          "absatz": "11-12",
+          "frage": "Warum können wir für unsere Brüder und Schwestern dankbar sein?",
+          "deine_bemerkung": "",
+          "unterstrichene_gedanken": [],
+          "besonders_bemerkenswert": false
+        }
+      ]
+    },
+    {
+      "abschnitt_id": "hauptteil_3",
+      "ueberschrift": "WIE WIR UNSERE DANKBARKEIT ZEIGEN KÖNNEN",
+      "eintraege": [
+        {
+          "absatz": "13",
+          "frage": "Wie können wir unsere Dankbarkeit zum Ausdruck bringen?",
+          "deine_bemerkung": "",
+          "unterstrichene_gedanken": [],
+          "besonders_bemerkenswert": false
+        },
+        {
+          "absatz": "14",
+          "frage": "Wie können wir unsere Dankbarkeit mit Worten zeigen? (Siehe auch die Bilder.)",
+          "deine_bemerkung": "",
+          "unterstrichene_gedanken": [],
+          "besonders_bemerkenswert": false
+        },
+        {
+          "absatz": "15",
+          "frage": "Wie können wir Jehova mit Worten unsere Dankbarkeit zeigen?",
+          "deine_bemerkung": "",
+          "unterstrichene_gedanken": [],
+          "besonders_bemerkenswert": false
+        },
+        {
+          "absatz": "16",
+          "frage": "Warum sollten wir unsere Dankbarkeit durch Taten zeigen?",
+          "deine_bemerkung": "",
+          "unterstrichene_gedanken": [],
+          "besonders_bemerkenswert": false
+        },
+        {
+          "absatz": "17-18",
+          "frage": "Wie können wir Jehova durch Taten unsere Dankbarkeit zeigen? (Römer 12:1).",
+          "deine_bemerkung": "",
+          "unterstrichene_gedanken": [],
+          "besonders_bemerkenswert": false
+        },
+        {
+          "absatz": "19",
+          "frage": "Warum möchtest du zeigen, dass du dankbar bist?",
+          "deine_bemerkung": "",
+          "unterstrichene_gedanken": [],
+          "besonders_bemerkenswert": false
+        }
+      ]
+    },
+    {
+      "abschnitt_id": "wiederholung",
+      "ueberschrift": "WIE WÜRDEST DU ANTWORTEN?",
+      "eintraege": [
+        {
+          "absatz": null,
+          "frage": "Warum ist Dankbarkeit so wichtig?",
+          "deine_bemerkung": "",
+          "unterstrichene_gedanken": [],
+          "besonders_bemerkenswert": false
+        },
+        {
+          "absatz": null,
+          "frage": "Wie können wir tiefe Dankbarkeit entwickeln?",
+          "deine_bemerkung": "",
+          "unterstrichene_gedanken": [],
+          "besonders_bemerkenswert": false
+        },
+        {
+          "absatz": null,
+          "frage": "Wie können wir zeigen, dass wir dankbar sind?",
+          "deine_bemerkung": "",
+          "unterstrichene_gedanken": [],
+          "besonders_bemerkenswert": false
+        }
+      ]
+    }
+  ]
+}
